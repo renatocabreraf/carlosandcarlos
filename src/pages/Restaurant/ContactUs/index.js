@@ -7,6 +7,7 @@ import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
 import MKInput from "components/MKInput";
 import MKButton from "components/MKButton";
+import ReservationOptions from "components/ReservationOptions";
 
 import DefaultNavbar from "examples/Navbars/DefaultNavbar";
 import DefaultFooter from "examples/Footers/DefaultFooter";
@@ -120,24 +121,7 @@ function ContactUs() {
                 <MKTypography variant="button" fontWeight="bold" display="block" mb={0.5}>
                   {t('contact.reservations')}
                 </MKTypography>
-                <MKTypography
-                  variant="caption"
-                  color="text"
-                  component="a"
-                  href="tel:8472592600"
-                  display="block"
-                >
-                  Chicago: 847-259-2600
-                </MKTypography>
-                <MKTypography
-                  variant="caption"
-                  color="text"
-                  component="a"
-                  href="tel:8479205058"
-                  display="block"
-                >
-                  Wilmette: 847-920-5058
-                </MKTypography>
+                <ReservationOptions />
                 <MKTypography
                   variant="caption"
                   color="text"
