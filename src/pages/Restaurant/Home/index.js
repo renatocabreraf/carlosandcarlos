@@ -13,6 +13,7 @@ import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
 import MKButton from "components/MKButton";
 import MKBadge from "components/MKBadge";
+import ReservationOptions from "components/ReservationOptions";
 
 import DefaultNavbar from "examples/Navbars/DefaultNavbar";
 import DefaultFooter from "examples/Footers/DefaultFooter";
@@ -414,25 +415,8 @@ function Home() {
             <MKTypography variant="body2" color="text" mb={3}>
               {t('home.reserve.description')}
             </MKTypography>
-            <Stack direction="row" spacing={2} justifyContent="center" flexWrap="wrap" useFlexGap>
-              <MKButton
-                component="a"
-                href="tel:8472592600"
-                variant="gradient"
-                color="info"
-                size="large"
-              >
-                Arlington Heights: 847-259-2600
-              </MKButton>
-              <MKButton
-                component="a"
-                href="tel:8479205058"
-                variant="gradient"
-                color="info"
-                size="large"
-              >
-                Wilmette: 847-920-5058
-              </MKButton>
+            <ReservationOptions />
+            <MKBox width="100%">
               <MKButton
                 component="a"
                 href="tel:+50278722432"
@@ -442,7 +426,7 @@ function Home() {
               >
                 Antigua: +502 7872 2432
               </MKButton>
-            </Stack>
+            </MKBox>
             </Grid>
           </Container>
         </MKBox>
