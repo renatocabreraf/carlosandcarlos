@@ -252,6 +252,47 @@ function Locations() {
                 </MKTypography>
               </MKBox>
 
+              {loc.id === "chicago" && (
+                <MKBox mt={2} mb={3}>
+                  <MKBox
+                    component="a"
+                    href="https://yelp.to/joDSHaQHMK"
+                    sx={{
+                      display: "inline-flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      maxWidth: "100%",
+                      backgroundColor: "#db982e",
+                      color: "#1c1813",
+                      textDecoration: "none",
+                      font: "600 14px/1.4 Jost, Inter, sans-serif",
+                      letterSpacing: "0.7px",
+                      padding: "16px 25px",
+                      minHeight: "48px",
+                      boxSizing: "border-box",
+                      borderRadius: 0,
+                      textAlign: "center",
+                      "&:hover": { backgroundColor: "#e2a748", color: "#1c1813" },
+                      "&:focus-visible": { outline: "2px solid #db982e", outlineOffset: "3px" },
+                    }}
+                  >
+                    {t("home.reserve.reserveOnYelp")}
+                  </MKBox>
+                  <MKTypography component="p" variant="body2" color="white" sx={{ mt: 1.5, fontSize: 14 }}>
+                    {t("home.reserve.preferToCall")}{" "}
+                    <MKTypography
+                      component="a"
+                      href="tel:+18472592600"
+                      variant="inherit"
+                      color="white"
+                      sx={{ textDecoration: "underline", whiteSpace: "nowrap" }}
+                    >
+                      (847) 259-2600
+                    </MKTypography>
+                  </MKTypography>
+                </MKBox>
+              )}
+
               {loc.whatsapp && (
                 <MKBox display="flex" alignItems="center" mb={1}>
                   <Icon fontSize="small" color="info" sx={{ mr: 1 }}>
