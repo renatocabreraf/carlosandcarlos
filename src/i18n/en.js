@@ -54,6 +54,10 @@ const en = {
     },
     reserve: {
       title: "Reserve Your Table",
+      chooseLocation: "Choose your location to reserve a table.",
+      reserveOnYelp: "RESERVE ON YELP",
+      preferToCall: "Prefer to call?",
+      wilmetteCall: "For reservations, please call",
       description: "We would be honored to provide you with a unique dining experience, excellent service, in addition to the ambiance, comfort and location.",
     },
     giftCards: {
