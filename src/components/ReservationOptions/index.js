@@ -68,12 +68,36 @@ export default function ReservationOptions() {
       <MKBox sx={{ borderTop: "1px solid rgba(128,128,128,.35)", pt: 2.5 }}>
         <MKTypography
           variant="body2"
-          sx={{ fontWeight: 600, letterSpacing: "1px", mb: 1 }}
+          sx={{ fontWeight: 600, letterSpacing: "1px", mb: "10px" }}
         >
           WILMETTE
         </MKTypography>
-        <MKTypography component="p" variant="body2" color="text">
-          {t("home.reserve.wilmetteCall")}{" "}
+        <MKBox
+          component="a"
+          href="https://yelp.to/nlYZwd4EYc"
+          sx={{
+            display: "inline-flex",
+            alignItems: "center",
+            justifyContent: "center",
+            maxWidth: "100%",
+            backgroundColor: "#db982e",
+            color: "#1c1813",
+            textDecoration: "none",
+            font: "600 14px/1.4 Jost, Inter, sans-serif",
+            letterSpacing: "0.7px",
+            padding: "16px 25px",
+            minHeight: "48px",
+            boxSizing: "border-box",
+            borderRadius: 0,
+            textAlign: "center",
+            "&:hover": { backgroundColor: "#e2a748", color: "#1c1813" },
+            "&:focus-visible": { outline: "2px solid #1c1813", outlineOffset: "3px" },
+          }}
+        >
+          {t("home.reserve.reserveOnYelp")}
+        </MKBox>
+        <MKTypography component="p" variant="body2" color="text" sx={{ mt: 1.5, fontSize: 14 }}>
+          {t("home.reserve.preferToCall")}{" "}
           <MKTypography
             component="a"
             href="tel:+18479205058"
@@ -83,7 +107,6 @@ export default function ReservationOptions() {
           >
             (847) 920-5058
           </MKTypography>
-          .
         </MKTypography>
       </MKBox>
     </MKBox>

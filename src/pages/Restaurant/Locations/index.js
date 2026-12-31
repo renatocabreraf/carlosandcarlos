@@ -35,6 +35,7 @@ const allLocations = [
     address: "27 West Campbell Ave.",
     cityDetail: "Arlington Heights, IL 60005",
     phone: "847-259-2600",
+    yelpUrl: "https://yelp.to/joDSHaQHMK",
     coordinates: { lat: 42.0826, lng: -87.9815 },
     hours: [
       "Please call for hours",
@@ -52,6 +53,7 @@ const allLocations = [
     address: "615 Green Bay Road",
     cityDetail: "Wilmette, Illinois 60091",
     phone: "847-920-5058",
+    yelpUrl: "https://yelp.to/nlYZwd4EYc",
     phoneAlt: "847-920-5307",
     coordinates: { lat: 42.0728, lng: -87.7226 },
     hours: [
@@ -252,11 +254,11 @@ function Locations() {
                 </MKTypography>
               </MKBox>
 
-              {loc.id === "chicago" && (
+              {loc.yelpUrl && (
                 <MKBox mt={2} mb={3}>
                   <MKBox
                     component="a"
-                    href="https://yelp.to/joDSHaQHMK"
+                    href={loc.yelpUrl}
                     sx={{
                       display: "inline-flex",
                       alignItems: "center",
@@ -282,12 +284,12 @@ function Locations() {
                     {t("home.reserve.preferToCall")}{" "}
                     <MKTypography
                       component="a"
-                      href="tel:+18472592600"
+                      href={`tel:+1${loc.phone.replace(/[^0-9]/g, "")}`}
                       variant="inherit"
                       color="white"
                       sx={{ textDecoration: "underline", whiteSpace: "nowrap" }}
                     >
-                      (847) 259-2600
+                      {loc.id === "chicago" ? "(847) 259-2600" : "(847) 920-5058"}
                     </MKTypography>
                   </MKTypography>
                 </MKBox>
